@@ -1,0 +1,147 @@
+.offers {
+    padding: 100px 5%;
+    background: #fff;
+    overflow: hidden;
+}
+
+.offers-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.offers-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 60px;
+}
+
+.offers-title {
+    text-align: left;
+}
+
+.offers-title h2 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.offers-title p {
+    max-width: 600px;
+    color: #666;
+}
+
+.view-all-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 15px 35px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.offers-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.offer-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.offer-circle-img {
+    width: 100px;
+    height: 100px;
+    background: #1a1a1a; /* აქ სქრინშოტზე სურათია, შეგიძლია bg-image დასვა */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.discount-tag {
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.offer-text h3 {
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.start-price {
+    font-size: 13px;
+    color: #888;
+}
+
+/* --- სურათების კოლაჟი --- */
+.offers-images {
+    position: relative;
+    height: 500px;
+}
+
+.img-box {
+    position: absolute;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.main-img {
+    width: 320px;
+    height: 400px;
+    left: 10%;
+    top: 50px;
+    z-index: 2;
+}
+
+.top-img {
+    width: 240px;
+    height: 240px;
+    right: 0;
+    top: 0;
+    z-index: 3;
+}
+
+.bottom-img {
+    width: 260px;
+    height: 180px;
+    right: 50px;
+    bottom: 0;
+    z-index: 4;
+}
+
+/* offer4 - დეკორაციის სტილი */
+.dots-pattern {
+    position: absolute;
+    right: 10px;
+    top: 20%;
+    z-index: 1;
+    width: 350px;
+    opacity: 0.6;
+}
+
+.dots-pattern img {
+    width: 100%;
+    transform-origin: center;
+}
+
+/* რესპონსივი */
+@media (max-width: 992px) {
+    .offers-content { grid-template-columns: 1fr; }
+    .offers-images { height: 600px; }
+}

@@ -1,0 +1,152 @@
+.home {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff;
+  padding-top: 80px;
+}
+
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.subtitle {
+  font-family: serif;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #555;
+  display: block;
+  margin-bottom: 15px; /* დაშორება სათაურამდე */
+}
+
+.title {
+  font-family: serif;
+  font-size: 2.2rem;
+  line-height: 1;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-style: italic;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.title span {
+  font-weight: 800;
+  font-style: normal;
+}
+
+.description {
+  margin: 25px 0 35px 0; /* დაშორება ზემოდან 25px, ქვემოდან 35px */
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+.hero-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+}
+
+.service-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.service-head {
+  margin-bottom: 24px;
+}
+
+.service-title {
+  font-family: serif;
+  font-size: 2rem;
+  line-height: 1.1;
+  margin: 8px 0 0;
+  color: #1a1a1a;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.service-card {
+  border: 1px solid #ececec;
+  padding: 24px 20px;
+  background: #fafafa;
+}
+
+.service-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  color: #111;
+}
+
+.service-card p {
+  margin: 0;
+  line-height: 1.6;
+  color: #444;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 0;
+    gap: 60px;
+  }
+
+  .hero-content {
+    flex: 1.2;
+    text-align: left;
+  }
+
+  .title {
+    font-size: 4.8rem;
+    line-height: 0.95;
+    letter-spacing: -1px;
+  }
+
+  .description {
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 40px 0 50px 0; /* დესკტოპზე უფრო დიდი დაშორებები */
+  }
+
+  .hero-image {
+    flex: 0.8;
+    justify-content: flex-end;
+  }
+
+  .hero-image img {
+    max-width: 550px;
+  }
+
+  .service-section {
+    padding: 20px 40px 100px;
+  }
+
+  .service-title {
+    font-size: 2.7rem;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}

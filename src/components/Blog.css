@@ -1,0 +1,125 @@
+.blog-section {
+    padding: 80px 5%;
+    background-color: #f8faff; /* ოდნავ მოცისფრო/მონაცრისფრო ფონი */
+    position: relative;
+}
+
+/* ზედა თეთრი ფუნჯის ეფექტი */
+.brush-divider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: white;
+    /* აქ შეგიძლია გამოიყენო brush-ის PNG სურათი როგორც mask ან background */
+    mask-image: url('../assets/brush-texture.png'); 
+    -webkit-mask-image: url('../assets/brush-texture.png');
+    mask-size: cover;
+}
+
+.blog-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.blog-title-area h2 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.blog-title-area p {
+    max-width: 500px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.discover-btn {
+    background: #000;
+    color: #fff;
+    padding: 15px 35px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Grid სისტემა */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.blog-card {
+    text-align: left;
+    cursor: pointer;
+}
+
+.blog-img-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.blog-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.blog-card:hover img {
+    transform: scale(1.1);
+}
+
+.blog-meta {
+    font-size: 13px;
+    color: #888;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.blog-info h3 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    transition: color 0.3s;
+}
+
+.blog-card:hover h3 {
+    color: #555;
+}
+
+.blog-arrow {
+    font-size: 20px;
+    transition: transform 0.3s;
+}
+
+.blog-card:hover .blog-arrow {
+    transform: translateX(10px);
+}
+
+/* რესპონსივი */
+@media (max-width: 992px) {
+    .blog-grid { grid-template-columns: repeat(2, 1fr); }
+    .blog-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+}
+
+@media (max-width: 600px) {
+    .blog-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,146 @@
+.home-about{
+    margin: 8rem 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.top-part, .bottom-part{
+    width: 100%;
+}
+
+.home-about-bg{
+    background-color: rgb(237, 240, 245);
+    margin-top: -0.5rem;
+    position: relative;
+}
+
+.home-about-container{
+    max-width: 90%;
+    margin: auto;
+    padding: 7rem 0;
+}
+
+.circle-img, .circle-space-img, .tringle-img{
+    display: none;
+}
+
+.left-side{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.left-side-text{
+    order: 2;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.left-side img{
+    width: 100%;
+    order: 1;
+}
+
+
+.right-side{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.right-side h2{
+    font-size: 40px;
+    color: #3b3b3b;
+}
+
+.right-side p{
+    line-height: 25px;
+    color: #3b3b3b;
+}
+
+
+
+@media (min-width: 1024px) {
+    .circle-space-img{
+        display: block;
+        position: absolute;
+        right: -200px;
+        top: 50px;
+    }
+
+    .tringle-img{
+        display: block;
+        position: absolute;
+        right: 90px;
+        top: 30px;
+    }
+
+    .home-about-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+    }
+
+    .circle-img{
+        display: block;
+        position: absolute;
+        bottom: 10px;
+        left: -70px;
+    }
+
+    .left-side{
+        width: 50%;
+    }
+
+    .right-side{
+        width: 50%;
+    }
+
+    .right-side h2{
+        font-size: 50px;
+    }
+}
+
+@media (min-width: 1300px) {
+    .circle-space-img{
+        right: -200px;
+        top: 150px;
+    }
+
+    .tringle-img{
+        right: 90px;
+        top: 130px;
+    }
+
+    .home-about-container{
+        max-width: 1200px;
+        gap: 5rem;
+    }
+
+    .left-side{
+        display: flex;
+        flex-direction: row;
+    }
+
+    .left-side-text{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        padding: 20px;
+    }
+
+    .left-side img{
+        height: 700px;
+        order: 2;
+    }
+
+    .right-side h2{
+        font-size: 60px;
+    }
+}
